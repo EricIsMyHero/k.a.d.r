@@ -1,10 +1,24 @@
 # K.A.D.R
 
-Azərbaycan dilində şəxsi video arxivi. Server tərəfi və hesab sistemi tələb etmir.
+K.A.D.R Azərbaycan dilində şəxsi video arxivi və pleyerdir. Video axınına baxmaq, başlıq və ya etiket üzrə axtarış etmək, sevimliləri və izləmə tarixçəsini kitabxanada görmək mümkündür.
+
+[Video arxivini aç](https://unecstudentshub.com/k.a.d.r/)
 
 ## İşə salmaq
 
-Bu qovluqda `python -m http.server 8000` əmrini işlədin, sonra http://localhost:8000 ünvanını açın. JSON yüklənməsi üçün HTML-i birbaşa fayl kimi açmayın. Statik hostinqdə bütün qovluğu olduğu kimi yerləşdirin.
+Repozitoriyanın kök qovluğunda Python 3 ilə statik server başladın.
+
+```bash
+python3 -m http.server 3000 --bind 127.0.0.1
+```
+
+Brauzerdə `http://127.0.0.1:3000/` ünvanını açın. Tətbiq [data/videos.json](data/videos.json) kataloqunu HTTP vasitəsilə yükləyir. Statik hostinqə köçürərkən qovluq strukturunu qoruyun. Videoların oynadılması kataloqda göstərilən media ünvanlarına giriş tələb edir.
+
+| Fayl | Təyinat |
+| --- | --- |
+| [index.html](index.html) | Video axını, axtarış və kitabxana bölmələri |
+| [app.js](app.js) | Kataloq yoxlaması, pleyer və brauzer yaddaşı |
+| [styles.css](styles.css) | Səhifələrin və pleyerin görünüşü |
 
 ## Video əlavə etmək
 
